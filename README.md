@@ -1,7 +1,11 @@
 ## Olá, me chamo Rafael Calixta!
 
 ### Seja bem-vindo ao meu perfil 🍕🍃☕ <br>
-Sou formado em Análise e Desenvolvimento de Sistemas e atualmente estou cursando pós-graduação em Segurança da Informação. Sou um grande entusiasta por desenvolvimento web e estou em busca de oportunidades que me desafiem e me permitam crescer profissionalmente. Em busca de oportunidade como Desenvolvedor Web Jr., sou comprometido com o desenvolvimento de projetos proveitosos, comunicação eficaz e motivado para integrar equipes dinâmicas. Pronto para contribuir ativamente enquanto aprimoro minhas habilidades através de experiências práticas.
+Sou web designer focado em empresas e consultorias que buscam uma presença digital sólida. Acredito que o site é a primeira conversa entre seu negócio e um cliente em potencial, por isso ele precisa transmitir clareza, maturidade e confiança imediata.
+
+Tenho formação em Análise e Desenvolvimento de Sistemas e pós-graduação em Segurança da Informação. Essa bagagem técnica me permite entregar projetos que unem estética refinada, código otimizado e proteção de dados, do briefing à publicação final.
+
+Trabalho de forma direta e próxima para construir um site que valorize o seu trabalho e facilite novas conversões.
 
 
   ##
